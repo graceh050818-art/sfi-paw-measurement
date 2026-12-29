@@ -1,0 +1,17 @@
+{
+  "aliases": {
+    "Crop Image ID": ["sample", "paw print"],
+    "Paw Length (mm)": ["pl"],
+    "Toe Spread (mm)": ["ts"],
+    "Intermediate Toe Spread (mm)": ["intermediate spread"]
+  },
+  "spreadsheets": [
+    {
+      "spreadsheet_url": "https://docs.google.com/spreadsheets/d/REPLACE_WITH_ID/edit",
+      "include_tabs": [".*"],
+      "exclude_tabs": ["(?i)instructions|summary"],
+      "layout": "auto",
+      "id_radius": 15
+    }
+  ]
+}
